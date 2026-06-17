@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="100%" height="100%" fill="#071024"/>
+  <g transform="translate(40,40)">
+    <rect width="720" height="520" rx="28" fill="#0b1220"/>
+    <g transform="translate(40,40)">
+      <rect x="0" y="0" width="300" height="180" rx="12" fill="#0f172a"/>
+      <circle cx="390" cy="110" r="70" fill="#10b981"/>
+      <text x="0" y="260" fill="#9ca3af" font-size="18" font-family="sans-serif">Cozy interior with natural wood details</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#064e3b" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#06121a"/>
+  <g transform="translate(80,60)">
+    <rect x="0" y="0" width="520" height="680" rx="36" fill="#0b1220" stroke="#11332a"/>
+    <g transform="translate(40,40)">
+      <ellipse cx="240" cy="360" rx="200" ry="140" fill="url(#g)" opacity="0.12"/>
+      <g transform="translate(40,40)">
+        <rect x="40" y="40" width="360" height="220" rx="20" fill="#ffffff" opacity="0.06"/>
+        <circle cx="220" cy="160" r="60" fill="#10b981"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(660,40)">
+    <rect x="0" y="0" width="440" height="680" rx="36" fill="#071021" stroke="#0f172a"/>
+    <g transform="translate(40,40)">
+      <rect x="0" y="0" width="360" height="360" rx="20" fill="#0f172a"/>
+      <text x="20" y="420" fill="#9ca3af" font-size="28" font-family="sans-serif">Barista pouring a fresh cup</text>
+    </g>
+  </g>
+</svg>
